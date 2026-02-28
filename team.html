@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Team</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">Our Team</div>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+    <nav id="nav-links">
+        <a href="index.html">Home</a>
+    </nav>
+</div>
+
+<section class="team-page">
+    <h1>Meet The Team</h1>
+
+    <div class="team-grid">
+
+        <!-- Software Team -->
+        <div class="team-section-grid">
+            <button class="toggle-btn" onclick="toggleSection('software')">Software Team</button>
+            <div class="team-members" id="software" style="display:none;">
+                <div class="member-card">
+                    <img src="img/Screenshot (93).png" alt="Ali Eissa">
+                    <div class="member-info">
+                        <h3>Ali Eissa</h3>
+                        <p>ID: 2422025</p>
+                    </div>
+                </div>
+                <div class="member-card">
+                    <img src="images/member2.jpg" alt="Ziad Ahmed">
+                    <div class="member-info">
+                        <h3>Ziad Ahmed</h3>
+                        <p>ID: 2422030</p>
+                    </div>
+                </div>
+                 <div class="member-card">
+                    <img src="images/member2.jpg" alt="Ziad Ahmed">
+                    <div class="member-info">
+                        <h3>Ziad Ahmed</h3>
+                        <p>ID: 2422030</p>
+                    </div>
+                </div>
+                <div class="member-card">
+                    <img src="img/Screenshot (93).png" alt="Ali Eissa">
+                    <div class="member-info">
+                        <h3>Ali Eissa</h3>
+                        <p>ID: 2422025</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+
+        <!-- Hardware Team -->
+        <div class="team-section-grid">
+            <button class="toggle-btn" onclick="toggleSection('hardware')">Hardware Team</button>
+            <div class="team-members" id="hardware" style="display:none;">
+                <div class="member-card">
+                    <img src="images/member3.jpg" alt="Mohamed Ramadan">
+                    <div class="member-info">
+                        <h3>Mohamed Ramadan</h3>
+                        <p>ID: 2422040</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI Team -->
+        <div class="team-section-grid">
+            <button class="toggle-btn" onclick="toggleSection('ai')">AI Team</button>
+            <div class="team-members" id="ai" style="display:none;">
+                <div class="member-card">
+                    <img src="images/member4.jpg" alt="Sarah Ahmed">
+                    <div class="member-info">
+                        <h3>Sarah Ahmed</h3>
+                        <p>ID: 2422050</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

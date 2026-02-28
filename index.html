@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Robotic Arm Project</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">ES MAKERS</div>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+    <nav id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="team.html">Team</a>
+    </nav>
+</div>
+
+<!-- Home -->
+<section class="home-section" id="home">
+    <div class="slider">
+        <img src="images/slide1.jpg" class="slide active">
+        <img src="images/slide2.jpg" class="slide">
+        <img src="images/slide3.jpg" class="slide">
+        <div class="controls">
+            <button onclick="prevSlide()">❮</button>
+            <button onclick="nextSlide()">❯</button>
+        </div>
+    </div>
+
+    <div class="home-text">
+        <h1>Robotic Arm Project</h1>
+        <p>Graduation project combining Software, Hardware, & AI Vision Systems.</p>
+        <button onclick="scrollToProjects()">Explore Projects</button>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About</h2>
+    <p>This project focuses on designing a robotic arm capable of intelligent interaction using AI, embedded systems, and modern software.</p>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+        <div class="skill-box">
+            <h3>Programming</h3>
+            <p>We used C++ and Python for robotic control and AI modules.</p>
+        </div>
+        <div class="skill-box">
+            <h3>Embedded Systems</h3>
+            <p>Arduino and microcontrollers manage hardware sensors and actuators.</p>
+        </div>
+        <div class="skill-box">
+            <h3>AI Vision</h3>
+            <p>Computer vision techniques detect objects and guide the arm.</p>
+        </div>
+        <div class="skill-box">
+            <h3>Hardware Design</h3>
+            <p>We designed mechanical joints, servo placements, and electronics boards.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-container">
+        <div class="project-card">
+            <img src="images/project1.jpg">
+            <button>View</button>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-container">
+        <div class="contact-box">
+            <i class="fas fa-envelope"></i>
+            <p>eissaali108@email.com</p>
+        </div>
+        <div class="contact-box">
+            <i class="fab fa-whatsapp"></i>
+            <p>+201 050 602 969</p>
+        </div>
+        <div class="contact-box">
+            <i class="fas fa-phone"></i>
+            <p>+201 050 602 969</p>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
